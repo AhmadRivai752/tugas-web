@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+
+  <title>Tracking Delivery Order</title>
+
+  <!-- Vue JS -->
+  <script src="https://cdn.jsdelivr.net/npm/vue@2/dist/vue.js"></script>
+
+  <link rel="stylesheet" href="tracking.css">
+</head>
+
+<body>
+
+<div id="app" class="container">
+
+  <h1>Tracking Delivery Order</h1>
+
+  <!-- Search -->
+  <input
+    type="text"
+    v-model="cariDO"
+    placeholder="Cari Nomor DO..."
+  >
+
+  <!-- Table -->
+  <table border="1">
+
+    <tr>
+      <th>No DO</th>
+      <th>Nama</th>
+      <th>Status</th>
+      <th>Ekspedisi</th>
+      <th>Paket</th>
+    </tr>
+
+    <tr
+      v-for="item in filterTracking"
+      :key="item.kode"
+    >
+
+      <td>{{ item.kode }}</td>
+      <td>{{ item.nama }}</td>
+      <td>{{ item.status }}</td>
+      <td>{{ item.ekspedisi }}</td>
+      <td>{{ item.paket }}</td>
+
+    </tr>
+
+  </table>
+
+  <br>
+
+  <a href="dashboard.html" class="kembali">
+    ← Kembali
+  </a>
+
+</div>
+
+<!-- Panggil JS -->
+<script src="dataBahanAjar.js"></script>
+
+</body>
+</html>

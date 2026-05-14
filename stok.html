@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Stok Bahan Ajar</title>
+
+  <!-- Vue JS -->
+  <script src="https://cdn.jsdelivr.net/npm/vue@2/dist/vue.js"></script>
+
+  <link rel="stylesheet" href="stok.css">
+</head>
+
+<body>
+
+<div id="app" class="container">
+
+  <h1>Stok Bahan Ajar</h1>
+
+  <table border="1" cellpadding="10">
+
+    <tr>
+      <th>Kode</th>
+      <th>Judul</th>
+      <th>Kategori</th>
+      <th>UPBJJ</th>
+      <th>Lokasi Rak</th>
+      <th>Harga</th>
+      <th>Stok</th>
+    </tr>
+
+    <tr v-for="item in stok" :key="item.kode">
+
+      <td>{{ item.kode }}</td>
+
+      <td>{{ item.judul }}</td>
+
+      <td>{{ item.kategori }}</td>
+
+      <td>{{ item.upbjj }}</td>
+
+      <td>{{ item.lokasiRak }}</td>
+
+      <td>Rp {{ item.harga }}</td>
+
+      <td>{{ item.qty }}</td>
+
+    </tr>
+
+  </table>
+
+  <br>
+
+   <a href="dashboard.html" class="kembali">
+    ← Kembali
+
+</div>
+
+<!-- file data -->
+<script src="dataBahanAjar.js"></script>
+
+</body>
+</html>

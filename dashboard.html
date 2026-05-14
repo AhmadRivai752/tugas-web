@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard SITTA UT</title>
+
+    <link rel="stylesheet" href="data.css">
+</head>
+
+<body>
+
+<header>
+    <h1>📊 Dashboard SITTA UT</h1>
+    <p>Sistem Informasi Tracking & Bahan Ajar</p>
+</header>
+
+<div class="container">
+
+    <!-- MENU -->
+    <div class="section">
+
+        <h2>📌 Menu</h2>
+
+        <a href="stok.html" class="menu-btn">
+            📚 Stok Bahan Ajar
+        </a>
+
+        <a href="tracking.html" class="menu-btn">
+            📦 Tracking Delivery Order
+        </a>
+
+    </div>
+
+    <!-- PENGGUNA -->
+    <div class="section">
+
+        <h2>👤 Data Pengguna</h2>
+
+        <div id="pengguna" class="grid"></div>
+
+    </div>
+
+    <!-- BAHAN AJAR -->
+    <div class="section">
+
+        <h2>📚 Data Bahan Ajar</h2>
+
+        <div id="bahanAjar" class="grid"></div>
+
+    </div>
+
+    <!-- TRACKING -->
+    <div class="section">
+
+        <h2>📦 Tracking Paket</h2>
+
+        <input type="text" id="inputResi" placeholder="Masukkan Nomor DO">
+
+        <button onclick="cekTracking()">
+            Cek
+        </button>
+
+        <div id="tracking"></div>
+
+    </div>
+
+</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script src="dataBahanAjar"></script>
+
+</body>
+</html>
